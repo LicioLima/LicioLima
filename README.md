@@ -103,7 +103,7 @@ Cloud               | Azure | AWS
   </a>
 </p>
 
-📍 Recife, PE | Disponível para atuação remota
+📍 Recife, PE | Disponível para atuação remota / híbrida e presencial
 
 ---
 
