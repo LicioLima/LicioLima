@@ -1,8 +1,7 @@
 <div align="center">
  
 <h1>Olá, eu sou Lício Martins de Lima 👋</h1>
-<h3>Engenheiro de Dados | Analytics Engineer</h3>
- 
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=800&color=38BDF8&center=true&vCenter=true&width=650&lines=Engenheiro+de+Dados+%7C+Analytics+Engineer;Python+%7C+SQL+%7C+PostgreSQL+%7C+dbt+%7C+Spark;Arquitetura+medalh%C3%A3o+%7C+Pipelines+%7C+Governan%C3%A7a;P%C3%B3s+em+Engenharia+e+Arquitetura+de+Dados" alt="Typing SVG" />
  
 <p><em>Data Engineer building end-to-end data pipelines: Python, SQL and medallion architecture.</em></p>
