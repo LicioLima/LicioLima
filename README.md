@@ -70,17 +70,6 @@
 
 ---
 
-## Foco atual
-
-```text
-Data Engineering    | ETL/ELT | Pipelines | Ingestão incremental | Idempotência
-Analytics Engineer  | dbt | Camada semântica | Data marts | Testes de dados
-Data Architecture   | Medalhão | Data Warehouse | Modelagem dimensional | Governança
-Cloud               | Azure | AWS
-```
-
----
-
 ## Contato
 
 <p align="left">
