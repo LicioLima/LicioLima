@@ -7,14 +7,14 @@
 <img align="right" height="150" src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExY2I0OTNqMjJpMW53OG90czdsYTVsd3c0Znh1cDY2YTgzaGppNXFsZyZlcD12MV9pbnRlcm5hbF9naWQmY3Q9Zw/LaVp0AyqR5bGsC5Cbm/giphy.gif" />
 
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=800&color=38BDF8&width=650&lines=Engenheiro+de+Dados+%7C+Analytics+Engineer;Python+%7C+SQL+%7C+dbt+%7C+Databricks+%7C+Airflow;Arquitetura+medalh%C3%A3o+%7C+Pipelines+%7C+Governan%C3%A7a;P%C3%B3s+em+Engenharia+e+Arquitetura+de+Dados" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=800&color=38BDF8&width=650&lines=Engenheiro+de+Dados+%7C+Analytics+Engineer;Python+%7C+SQL+%7C+dbt+%7C+Spark+%7C+PostgreSQL;Arquitetura+medalh%C3%A3o+%7C+Pipelines+%7C+Governan%C3%A7a;Agentes+SQL+com+LLM+%7C+LangChain;P%C3%B3s+em+Engenharia+e+Arquitetura+de+Dados+com+IA" alt="Typing SVG" />
 </p>
 
 <p align="left">
   Construo pipelines de dados de ponta a ponta, da extração na origem ao dashboard da diretoria.
-  No último projeto levei <b>mais de 23 milhões de linhas</b> de SQL Server e SAP HANA para um
-  Data Warehouse em PostgreSQL com <b>arquitetura medalhão</b>, derrubando a carga diária de
-  30 para <b>8 minutos</b>, com <b>99% de sucesso</b> nas execuções agendadas.
+  Na Kiosk Brands levei <b>mais de 23 milhões de linhas</b> de SQL Server e SAP HANA para um
+  Data Warehouse em PostgreSQL com <b>arquitetura medalhão</b>, reduzindo a carga diária de
+  25-30 para cerca de <b>8 minutos</b>, com <b>99% de sucesso</b> nas execuções agendadas.
 </p>
 
 <br clear="right"/>
@@ -23,14 +23,23 @@
 
 ## Sobre mim
 
-- 🏗️ Arquiteto e construo Data Warehouses em **arquitetura medalhão** (Bronze, Silver, Gold)
+- 🏗️ Construo Data Warehouses em **arquitetura medalhão** (Bronze, Silver, Gold)
 - 🐍 Desenvolvo pipelines em **Python** com idempotência, retry com backoff e testes em pytest
-- 🗄️ **SQL avançado**: CTEs, window functions, tuning de query e particionamento
-- 🔬 Modelo **camada semântica e data marts em dbt**, com testes de dados e documentação
+- 🗄️ **SQL avançado**: CTEs, window functions e tuning de query
+- 🔬 **dbt** com camada semântica, testes de dados e documentação, em projetos próprios
+- 🤖 **Agente SQL com LLM** (LangChain) sobre a camada Gold, avaliado em 30 perguntas: **30/30** com as definições do dbt e 28/30 sem
 - 🛡️ Trato **qualidade e governança** como requisito: validação por camada, trilha de auditoria e catálogo de dados
 - 📈 **Power BI e DAX** para indicadores de negócio (NPS, CSAT, FCR, SLA)
-- 🎓 Cursando **Pós-Graduação em Engenharia e Arquitetura de Dados** pela XP Educação
---- 
+- 🎓 Cursando **Pós-Graduação em Engenharia e Arquitetura de Dados com IA** pela XP Educação
+
+---
+
+## Projetos em destaque
+
+- **Métricas governadas com dbt e agente SQL com LLM** (PostgreSQL, dbt, LangChain, Docker): 92 verificações dbt aprovadas, reconciliação Silver × Gold que bloqueia a publicação e agente com usuário somente leitura na Gold. <!-- adicione o link do repositório -->
+- **Streaming lakehouse do Tesouro Direto** (Kafka Connect, Amazon S3, Spark SQL, Docker): ingestão em arquitetura medalhão com imagem customizada do Kafka Connect. <!-- adicione o link do repositório -->
+
+---
 
 ## Stack principal
 
@@ -40,10 +49,17 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white" alt="dbt" />
-  <img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Apache Airflow" />
-  <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks" />
   <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Apache Spark" />
   <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Apache Kafka" />
+</div>
+
+### IA aplicada a dados
+
+<div align="left">
+  <img src="https://img.shields.io/badge/LLM-Agentes%20SQL-1C3C3C?style=for-the-badge" alt="LLM" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/Anthropic%20API-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic API" />
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-1C3C3C?style=for-the-badge" alt="Prompt Engineering" />
 </div>
 
 ### Bancos de dados e cloud
@@ -68,6 +84,13 @@
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 </div>
 
+### Em estudo e cursos
+
+<div align="left">
+  <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks" />
+  <img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Apache Airflow" />
+</div>
+
 ---
 
 ## Contato
@@ -81,7 +104,7 @@
   </a>
 </p>
 
-📍 Recife, PE | Disponível para atuação
+📍 Recife, PE | Disponível para novas oportunidades
 
 ---
 
