@@ -36,8 +36,8 @@
 
 ## Projetos em destaque
 
-- **Métricas governadas com dbt e agente SQL com LLM** (PostgreSQL, dbt, LangChain, Docker): 92 verificações dbt aprovadas, reconciliação Silver × Gold que bloqueia a publicação e agente com usuário somente leitura na Gold. <!-- adicione o link do repositório -->
-- **Streaming lakehouse do Tesouro Direto** (Kafka Connect, Amazon S3, Spark SQL, Docker): ingestão em arquitetura medalhão com imagem customizada do Kafka Connect. <!-- adicione o link do repositório -->
+- **Métricas governadas com dbt e agente SQL com LLM** (PostgreSQL, dbt, LangChain, Docker): 92 verificações dbt aprovadas, reconciliação Silver × Gold que bloqueia a publicação e agente com usuário somente leitura na Gold. [Ver repositório](https://github.com/LicioLima/Agente-SQL)
+- **Streaming lakehouse do Tesouro Direto** (Kafka Connect, Amazon S3, Spark SQL, Docker): ingestão em arquitetura medalhão com imagem customizada do Kafka Connect. [Ver repositório](https://github.com/LicioLima/Tesouro-Direto-Streaming-Lakehouse)
 
 ---
 
